@@ -50,7 +50,7 @@ pip install ytsaurus-clickhouse-proxy
 Or from source:
 
 ```bash
-git clone https://github.com/your-username/ytsaurus-clickhouse-proxy.git
+git clone https://github.com/klipbn/ytsaurus_clickhouse_proxy.git
 cd ytsaurus-clickhouse-proxy
 pip install -e .
 ```
@@ -225,7 +225,7 @@ LOGICAL_CATALOG = {
 Pull requests are welcome! Please open an issue first to discuss what you'd like to change.
 
 ```bash
-git clone https://github.com/your-username/ytsaurus-clickhouse-proxy.git
+git clone https://github.com/klipbn/ytsaurus_clickhouse_proxy.git
 cd ytsaurus-clickhouse-proxy
 pip install -e ".[dev]"
 ```
