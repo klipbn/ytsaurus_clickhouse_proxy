@@ -4,8 +4,9 @@
 
 **A lightweight FastAPI proxy that makes [YTsaurus](https://ytsaurus.tech) CHYT look like a native ClickHouse endpoint — so DBeaver, DataGrip and any JDBC client just works.**
 
-[![PyPI version](https://badge.fury.io/py/ytsaurus-clickhouse-proxy.svg)](https://badge.fury.io/py/ytsaurus-clickhouse-proxy)
-[![Python Versions](https://img.shields.io/pypi/pyversions/ytsaurus-clickhouse-proxy)](https://pypi.org/project/ytsaurus-clickhouse-proxy/)
+
+[![PyPI version](https://img.shields.io/pypi/v/ytsaurus-clickhouse-proxy.svg)](https://badge.fury.io/py/ytsaurus-clickhouse-proxy)
+[![Python Versions](https://img.shields.io/badge/python-3.9%2B-blue)](https://pypi.org/project/ytsaurus-clickhouse-proxy/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Downloads](https://pepy.tech/badge/ytsaurus-clickhouse-proxy)](https://pepy.tech/project/ytsaurus-clickhouse-proxy)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688.svg?logo=fastapi)](https://fastapi.tiangolo.com)
