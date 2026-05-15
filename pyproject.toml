@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ytsaurus-clickhouse-proxy"
+version = "0.1.0"
+description = "FastAPI proxy that exposes YTsaurus CHYT as a ClickHouse HTTP/JDBC endpoint for DBeaver, DataGrip and other SQL clients"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Alexey Voronko", email = "klipefrem@gmail.com" },
+]
+keywords = ["ytsaurus", "clickhouse", "chyt", "jdbc", "dbeaver", "datagrip", "proxy", "fastapi"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Database",
+    "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+    "Framework :: FastAPI",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "httpx>=0.27.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/klipbn/ytsaurus_clickhouse_proxy"
+Repository = "https://github.com/klipbn/ytsaurus_clickhouse_proxy"
+"Bug Tracker" = "https://github.com/klipbn/ytsaurus_clickhouse_proxy/issues"
+
+[project.scripts]
+ytsaurus-clickhouse-proxy = "ytsaurus_clickhouse_proxy.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ytsaurus_clickhouse_proxy*"]

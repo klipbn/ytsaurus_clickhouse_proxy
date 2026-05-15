@@ -1,0 +1,14 @@
+version: "3.8"
+services:
+  yt-clickhouse-proxy:
+    build: .
+    ports:
+      - "8123:8123"
+    environment:
+      YT_PROXY: "http://your-yt-cluster.example.com"   # ← change this
+      CLIQUE_ALIAS: "ch_public"
+      YT_TOKEN_PATH: "/root/.yt/token"
+      DEFAULT_FORMAT: "RowBinaryWithNamesAndTypes"
+      MAX_TABLES_IN_COLUMNS_UNION: "100"
+    volumes:
+      - ~/.yt/token:/root/.yt/token:ro
